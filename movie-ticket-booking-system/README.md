@@ -11,8 +11,8 @@ This project is a Spring Boot implementation of the backend APIs for a ticket bo
 * Booking History -> Users can view their booking history and check the details of their past bookings.
 
 ## Technologies Used
-* Java 17+
-* Spring Boot 3.3.0 
+* Java 
+* Spring Boot 
 * Spring Data JPA
 * MySQL (as the database)
 * Maven (for dependency management)
@@ -20,7 +20,7 @@ This project is a Spring Boot implementation of the backend APIs for a ticket bo
 ## Getting Started
 To set up the project on your local machine, follow these steps:
 
-1. Clone the repository: `git clone https://github.com/JavaaTechSolutions/movie-ticket-booking-system.git
+1. Clone the repository
 2. Navigate to the project directory
 3. Configure the database settings in `application.properties` file.
 4. Build the project using Maven: `mvn clean install`
@@ -33,6 +33,5 @@ This project uses MySQL as the database. Follow these steps to set up the databa
 2. Create a new database named movie_ticket_booking.
 3. Update the database configuration in `application.properties` file.
 
-## API Documentation
-The API documentation for this project can be found at `http://localhost:8080/swagger-ui.html`. It provides detailed information about each API, including request/response formats and parameters.
+
 
